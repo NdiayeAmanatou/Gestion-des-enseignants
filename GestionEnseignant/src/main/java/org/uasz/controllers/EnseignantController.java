@@ -32,4 +32,9 @@ public class EnseignantController {
         enseignantService.add(enseignant);
         return "redirect:/";
     }
+    @RequestMapping("/edit")
+    public String edit(Long id, Model model){
+        Enseignant enseignant
+    }
+
 }
